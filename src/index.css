@@ -1,0 +1,9 @@
+/* Load Aktiv Grotesk from Adobe Fonts / CDN */
+@import url("https://use.typekit.net/xxxxxx.css");
+
+@import "tailwindcss";
+
+/* Apply globally */
+body {
+  font-family: "aktiv-grotesk", sans-serif;
+}
