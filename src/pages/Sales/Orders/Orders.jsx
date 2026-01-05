@@ -304,7 +304,7 @@ const Orders = () => {
   };
 
   return (
-    <div className="p-6 max-w-[920px] mx-auto space-y-6" onClick={() => {}}>
+    <div className="p-6 max-w-full mx-auto space-y-6" onClick={() => {}}>
       <PreviousExportsModal isOpen={showExportsModal} onClose={() => setShowExportsModal(false)} />
       <ExportConfirmationModal isOpen={showExportModal} onClose={() => setShowExportModal(false)} />
       

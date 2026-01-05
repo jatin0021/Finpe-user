@@ -23,11 +23,11 @@ const SidebarItem = ({ icon: Icon, label, active, to }) => {
   return (
     <Link to={to}>
       <div
-        className={`flex items-center justify-between h-[42px] px-4 rounded-xl cursor-pointer text-sm font-semibold transition-all select-none
+        className={`flex items-center justify-between h-[42px] px-4 rounded-xl cursor-pointer text-sm font-semibold transition-all select-none border
           ${
             active
-              ? "bg-green-50 text-green-700"
-              : "text-gray-700 hover:bg-gray-100"
+              ? "bg-green-50 text-green-700 border-green-600"
+              : "text-gray-700 hover:bg-gray-100 border-transparent"
           }
         `}
       >
@@ -46,8 +46,8 @@ const SidebarDropdown = ({ icon: Icon, label, active, isOpen, onToggle, children
     <div className="relative">
       {/* Header */}
       <div
-        className={`relative z-20 flex items-center justify-between h-[42px] px-4 rounded-xl cursor-pointer text-sm font-semibold transition-all select-none
-          ${isOpen || active ? 'bg-green-50 text-green-700' : 'text-gray-700 hover:bg-gray-100'}
+        className={`relative z-20 flex items-center justify-between h-[42px] px-4 rounded-xl cursor-pointer text-sm font-semibold transition-all select-none border
+          ${isOpen || active ? 'bg-green-50 text-green-700 border-green-600' : 'text-gray-700 hover:bg-gray-100 border-transparent'}
         `}
         onClick={onToggle}
       >
@@ -75,8 +75,8 @@ const SidebarDropdown = ({ icon: Icon, label, active, isOpen, onToggle, children
 const SubItem = ({ label, to, active }) => {
   return (
     <Link to={to} className="block w-full">
-      <div className={`flex items-center w-full px-4 py-2 mx-2 rounded-lg cursor-pointer text-[15px] font-medium transition-all text-left
-        ${active ? 'bg-white text-green-700 shadow-sm' : 'text-gray-500 hover:text-gray-900 hover:bg-gray-100/50'}
+      <div className={`flex items-center w-full px-4 py-2 rounded-xl cursor-pointer text-sm font-medium transition-all text-left border
+        ${active ? 'bg-green-50 text-green-700 border-green-600' : 'text-gray-500 hover:text-gray-900 hover:bg-gray-100 border-transparent'}
       `}>
         <span className="pl-9">{label}</span>
       </div>

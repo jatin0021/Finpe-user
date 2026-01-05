@@ -22,7 +22,7 @@ const SubmittedRefunds = () => {
     const [showExportModal, setShowExportModal] = useState(false);
 
   return (
-    <div className="p-6 max-w-[920px] mx-auto space-y-6">
+    <div className="p-6 max-w-full mx-auto space-y-6">
       <PreviousExportsModal isOpen={showExportsModal} onClose={() => setShowExportsModal(false)} />
       <ExportConfirmationModal isOpen={showExportModal} onClose={() => setShowExportModal(false)} />
       
